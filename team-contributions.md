@@ -3,7 +3,7 @@
 | Member | GitHub username | Contribution |
 |---|---|---|
 | Nagah | @Nagahh66 | Created the repository and README structure, wrote the problem statement and target users, created this file, reviewed Student B's Pull Request |
-| Student B name | @omg3172004 | Created and assigned the Issues, wrote the proposed idea and benefits, reviewed Student A's Pull Request |
+| Samy | @omg3172004 | Created and assigned the Issues, wrote the proposed idea and benefits, reviewed Student A's Pull Request |
 
 ## Team Reflection
 
